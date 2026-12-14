@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PASL Memory</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav>
+        <a href="/">Dashboard</a>
+        <a href="/activity">Activity</a>
+        <a href="/memory">Memory</a>
+    </nav>
+    <div class="container">
+        <h1>User Knowledge Base</h1>
+        <table class="memory-table">
+            <thead>
+                <tr>
+                    <th>Type</th>
+                    <th>Content</th>
+                    <th>Confidence</th>
+                    <th>Importance</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for mem in memories %}
+                <tr>
+                    <td>{{ mem.type }}</td>
+                    <td>{{ mem.content }}</td>
+                    <td>{{ mem.confidence }}</td>
+                    <td>{{ mem.importance }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </div>
+</body>
+</html>

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PASL Activity</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav>
+        <a href="/">Dashboard</a>
+        <a href="/activity">Activity</a>
+        <a href="/memory">Memory</a>
+    </nav>
+    <div class="container">
+        <h1>Request Activity</h1>
+        <div class="list">
+            {% for rid in trace_ids %}
+            <div class="item">
+                <a href="/activity/{{ rid }}">{{ rid }}</a>
+                <span>{{ traces[rid][-1].timestamp }}</span>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</body>
+</html>

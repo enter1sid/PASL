@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PASL Dashboard</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav>
+        <a href="/">Dashboard</a>
+        <a href="/activity">Activity</a>
+        <a href="/memory">Memory</a>
+    </nav>
+    <div class="container">
+        <h1>PASL Dashboard</h1>
+        <div class="grid">
+            <div class="card">
+                <h3>System State</h3>
+                <p class="big">{{ metrics.state }}</p>
+            </div>
+            <div class="card">
+                <h3>Uptime</h3>
+                <p class="big">{{ metrics.uptime }}</p>
+            </div>
+            <div class="card">
+                <h3>Total Requests</h3>
+                <p class="big">{{ metrics.total_requests }}</p>
+            </div>
+            <div class="card">
+                <h3>Memories Captured</h3>
+                <p class="big">{{ metrics.memories_created }}</p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

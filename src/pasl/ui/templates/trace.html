@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>PASL Trace</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+    <nav>
+        <a href="/">Dashboard</a>
+        <a href="/activity">Activity</a>
+        <a href="/memory">Memory</a>
+    </nav>
+    <div class="container">
+        <h1>Trace: {{ trace.request_id }}</h1>
+        <div class="timeline">
+            {% for event in trace.timeline %}
+            <div class="event">
+                <span class="time">{{ event.timestamp }}</span>
+                <span class="type">{{ event.event }}</span>
+                <span class="payload">{{ event.payload }}</span>
+            </div>
+            {% endfor %}
+        </div>
+    </div>
+</body>
+</html>
